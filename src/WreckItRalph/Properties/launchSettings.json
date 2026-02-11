@@ -1,0 +1,14 @@
+{
+  "profiles": {
+    "WreckItRalph": {
+      "commandName": "Project",
+      "workingDirectory": "$(SolutionDir)",
+      "commandLineArgs": ""
+    },
+    "WreckItRalph (Dry Run)": {
+      "commandName": "Project",
+      "workingDirectory": "$(SolutionDir)",
+      "commandLineArgs": "--dry-run"
+    }
+  }
+}
